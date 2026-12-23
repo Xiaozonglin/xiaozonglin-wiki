@@ -1,5 +1,5 @@
 ---
-title: '「进行中」XDSec SSO开发小记'
+title: '「已弃坑」XDSec SSO开发小记'
 date: 2026-05-17
 authors: 林林
 slug: /xdsec-sso-dev-notes/
